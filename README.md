@@ -23,7 +23,7 @@ I work as an Assistant System Engineer at TCS and I’m pursuing an MCA at Jamia
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/kaif-khan-87277724b) · [Email](mailto:kaifkhan.biz@gmail.com) · [Codeforces](https://codeforces.com/profile/kaifkhan.) · [Resume](https://drive.google.com/file/d/1riZMiJxA9fluGOdFs84N0EnY0h0kSTFI/view)
+[LinkedIn](https://www.linkedin.com/in/kaif-khan-87277724b) · [Email](mailto:kaifkhan170104@gmail.com) · [Codeforces](https://codeforces.com/profile/kaifkhan.) · [Resume](https://drive.google.com/file/d/1riZMiJxA9fluGOdFs84N0EnY0h0kSTFI/view)
 
 ---
 
