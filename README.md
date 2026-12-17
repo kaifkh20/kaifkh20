@@ -1,48 +1,30 @@
-# 👋 Hi, I'm Kaif Khan
+# Hi, I’m Kaif Khan 👋
 
-**Recent Graduate (2025) | AI Enthusiast | Developer**
+**Software Developer | Backend & Generative AI**
 
----
+I work as an Assistant System Engineer at TCS and I’m pursuing an MCA at Jamia Hamdard. I like building things from first principles to understand how they work, from task queues and parsers to Transformers.
 
-## 🚀 About Me
+## 🚀 Featured Projects
 
-- 🎓 **Student** graduated in 2025, passionate about technology and lifelong learning.
-- 💡 Exploring new ideas in AI, programming, and web development.
-- 🌍 I enjoy learning languages—picked up Arabic for fun and knowledge!
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [TQueue](https://github.com/kaifkh20/tqueue) | Async task engine with retries and crash recovery | Java, Spring Boot, PostgreSQL |
+| [SLM](https://github.com/kaifkh20/slm) | Small GPT-style language model built from scratch | Python, PyTorch |
+| [AI Code Search](https://github.com/kaifkh20/ai-codesearch) | Semantic search over source code | FAISS, Tree-sitter, Gemini API |
+| [AI Engine](https://github.com/kaifkh20/ai-engine) | Hybrid search engine with reranking and RAG | BM25, FAISS, Flask |
+| [CEMS](https://github.com/kaifkh20/cems) | College event management with QR ticketing | React, Express, MongoDB |
+| [JSON Parser](https://github.com/kaifkh20/json-parser-c) | Zero-dependency JSON parser | C |
 
 ## 🛠️ Skills
 
-- **Languages:** Python, C, Java, JavaScript
-- **AI & ML:** Machine Learning, Deep Learning
-- **Web Development:** HTML, CSS, JavaScript (and more)
-- **Other:** Data Structures & Algorithms, Software Engineering Principles
+- **Languages:** Java, Python, C/C++, Go, JavaScript, SQL
+- **Backend:** Spring Boot, FastAPI, Node.js, PostgreSQL, MongoDB
+- **AI:** PyTorch, LangGraph, LangChain, RAG, FAISS
 
-## 🌟 Favorite Projects
+## 📫 Connect
 
-- [AI-Codesearch](https://github.com/kaifkh20/ai-codesearch): Smart code search powered by machine learning
-- [AI-Engine](https://github.com/kaifkh20/ai-engine): Building intelligent AI solutions and frameworks
-- [Json-Parser-C](https://github.com/kaifkh20/json-parser-c): Lightweight JSON parser in C
-- [D2L](https://github.com/kaifkh20/d2l): Deep learning explorations
-- [TTOE-RL](https://github.com/kaifkh20/ttoe-rl): Reinforcement learning Tic-Tac-Toe
-
-## 📊 GitHub Stats
-
-![Kaif Khan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kaifkh20&show_icons=true&hide_title=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kaifkh20&layout=compact&theme=radical)
-
-## 📫 Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/kaif-khan-87277724b)
-- [Resume](https://drive.google.com/file/d/1riZMiJxA9fluGOdFs84N0EnY0h0kSTFI/view)
-
-## ✨ Fun Fact
-
-> Besides programming, I love learning languages—Arabic is one I picked up for knowledge! I believe in the power of curiosity and continuous learning.
-
-## 😂 Here’s a Funny GIF!
-
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHdvamlmajh2NGJtdm5tbG5kaXp6b3ViOHhteWNmYXIzMTZqN29obCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mTPjPA6SSXgTsnZ1Dh/giphy.gif" width="400" alt="Funny Coding Gif" />
+[LinkedIn](https://www.linkedin.com/in/kaif-khan-87277724b) · [Email](mailto:kaifkhan.biz@gmail.com) · [Codeforces](https://codeforces.com/profile/kaifkhan.) · [Resume](https://drive.google.com/file/d/1riZMiJxA9fluGOdFs84N0EnY0h0kSTFI/view)
 
 ---
 
-**Let’s build something amazing together!**
+Outside code, I enjoy learning languages. Arabic is one I picked up for fun.
